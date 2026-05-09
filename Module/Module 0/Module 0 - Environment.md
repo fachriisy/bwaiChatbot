@@ -106,7 +106,7 @@ Ollama memungkinkan kamu menjalankan LLM secara **lokal di komputermu sendiri**,
 
 **Langkah-langkah Install:**
 
-1. Download installer Ollama di [https://ollama.com/download](https://ollama.com/download)
+1. Download installer Ollama di [ttps://ollama.com/downloadh](https://ollama.com/download)
 2. Pilih sesuai OS kamu (Windows / macOS / Linux) dan install
 3. Buka terminal, jalankan model:
 ```bash
